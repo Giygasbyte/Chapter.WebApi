@@ -1,0 +1,11 @@
+﻿# Configurações privadas
+appsettings.Development.json
+
+# Arquivos gerados pelo Visual Studio
+.vs/
+bin/
+obj/
+
+# Arquivos temporários
+*.user
+*.suo
