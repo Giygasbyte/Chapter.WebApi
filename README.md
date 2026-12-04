@@ -79,6 +79,24 @@ Não publique o arquivo `appsettings.Development.json`, pois ele contém configu
 
 O projeto utiliza SQL Server e Entity Framework Core para persistência dos dados.
 
+### Configuração do banco de dados
+
+1. Abra o SQL Server Management Studio (SSMS).
+2. Abra o arquivo `database/script.sql` do repositório.
+3. Execute o script para criar o banco `Chapter`, suas tabelas e os livros de exemplo.
+4. Após a execução, crie um usuário de demonstração utilizando:
+
+```sql
+INSERT INTO dbo.Usuarios (Email, Senha)
+VALUES ('teste@chapter.com', '1234');
+```
+
+**Credenciais de demonstração:**
+- E-mail: `teste@chapter.com`
+- Senha: `1234`
+
+Essas credenciais são exclusivamente para fins acadêmicos e demonstração. Não utilize esse modelo de armazenamento de senhas em aplicações reais.
+
 As entidades principais são:
 
 - Livro
